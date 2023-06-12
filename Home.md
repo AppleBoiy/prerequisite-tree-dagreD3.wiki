@@ -34,15 +34,6 @@ The Prerequisite Tree tool can be customized to fit your specific needs. Here ar
 * You can modify the styles in the `tree.css` file to customize the appearance of the prerequisite tree.
 * Additional configuration options and functionality can be implemented by modifying the `tree.js` file.
 
-
-## Contributing
-
-Contributions to the Prerequisite Tree repository are welcome! If you have any suggestions, improvements, or bug fixes, please open an issue or submit a pull request.
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
 [dagreD3]: https://github.com/dagrejs/dagre-d3
 [D3.js]: https://d3js.org
 [SheetJS]: https://sheetjs.com
