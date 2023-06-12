@@ -1,16 +1,3 @@
-## Contributing
-
-Contributions are welcome! If you have any suggestions, improvements, or bug fixes, please feel free to contribute. You can:
-
-- Open an issue to discuss potential changes or report a bug.
-- Fork the repository and submit a pull request with your modifications.
-
-Please make sure to follow the [Contributing Guidelines](https://github.com/AppleBoiy/prerequisite-tree/blob/main/README.md#guidelines) when submitting pull requests.
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
 ## Acknowledgements
 
 Special thanks to the following libraries and frameworks used in this project:
