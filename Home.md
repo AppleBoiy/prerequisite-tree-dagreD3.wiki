@@ -47,7 +47,7 @@ Please make sure to follow the [Contributing Guidelines](https://github.com/Appl
 
 ## License
 
-This project is licensed under the [MIT License](https://github.com/AppleBoiy/prerequisite-tree/blob/main/LICENSE.md).
+This project is licensed under the [MIT License](https://github.com/AppleBoiy/prerequisite-tree/blob/main/LICENSE).
 
 [dagreD3]: https://github.com/dagrejs/dagre-d3
 [D3.js]: https://d3js.org
