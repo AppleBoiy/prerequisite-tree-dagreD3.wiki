@@ -43,7 +43,7 @@ Contributions are welcome! If you have any suggestions, improvements, or bug fix
 - Open an issue to discuss potential changes or report a bug.
 - Fork the repository and submit a pull request with your modifications.
 
-Please make sure to follow the [Contributing Guidelines](https://github.com/AppleBoiy/prerequisite-tree/blob/main/README.md#guidelines) when submitting pull requests.
+Please make sure to follow the [Contributing Guidelines](.github/CONTRIBUTING.md) when submitting pull requests.
 
 ## License
 
