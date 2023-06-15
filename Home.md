@@ -3,7 +3,7 @@
 ![tree](https://github.com/AppleBoiy/prerequisite-tree/blob/main/docs/img/tree_view_screenshot.png)
 
 
-This is the wiki page for the Prerequisite Tree repository. The Prerequisite Tree is a tool that converts a spreadsheet containing course data into a graphical representation of the course prerequisites. It utilizes the [dagreD3] library, [D3.js], and [SheetJS] to generate the tree view.
+> This is the wiki page for the Prerequisite Tree repository. The Prerequisite Tree is a tool that converts a spreadsheet containing course data into a graphical representation of the course prerequisites. It utilizes the [dagreD3] library, [D3.js], and [SheetJS] to generate the tree view.
 
 
 ## Table of Contents
