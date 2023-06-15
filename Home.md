@@ -26,7 +26,7 @@ This is the wiki page for the Prerequisite Tree repository. The Prerequisite Tre
 
 ## Overview
 
-The Prerequisite Tree tool allows users to visualize and explore the prerequisite relationships between different courses. It fetches course data from a Google Spreadsheet, converts it into a JSON format, and generates a tree view using the [dagreD3] library. Users can hover over nodes to view prerequisite details and navigate the tree to understand the course dependencies.
+The Prerequisite Tree tool allows users to visualize and explore the prerequisite relationships between different courses. It fetches course data from a [Google Sheets], converts it into a JSON format, and generates a tree view using the [dagreD3] library. Users can hover over nodes to view prerequisite details and navigate the tree to understand the course dependencies.
 
 ## Getting Started
 
@@ -55,8 +55,7 @@ The Prerequisite Tree tool allows users to visualize and explore the prerequisit
 ### Usage
 
 1. Open the `index.html` file in a web browser.
-2. Provide the URL of the spreadsheet in the spreadsheetUrl variable inside the [`main`](./docs/js/tree.js) function in
-   the [`tree.js] file.
+2. Provide the URL of the spreadsheet in the [spreadsheetUrl](https://github.com/AppleBoiy/prerequisite-tree/blob/main/docs/js/tree.js#L6) variable inside the [tree.js] file.
    ```javascript {.line-numbers}
    // Some code above
 
@@ -64,6 +63,8 @@ The Prerequisite Tree tool allows users to visualize and explore the prerequisit
        const spreadsheetUrl = "https://link/to/your/spreadsheets";
        //Rest of the code goes here
    }
+
+   // Some code below
    ```
    Save the changes.
 
@@ -83,7 +84,7 @@ The Prerequisite Tree tool allows users to visualize and explore the prerequisit
 To use the Prerequisite Tree tool, you need to prepare a spreadsheet containing the course data. Follow these steps to
 prepare the spreadsheet:
 
-1. Create a new spreadsheet using a program like Microsoft Excel or Google Sheets.
+1. Create a new spreadsheet using a program like [Microsoft Excel] or [Google Sheets].
 2. Create a table to represent the course data. The table should have the following columns:
 
    | code    | abbr    | parent | children | conditions                | year | term | full name (ENG)                  | credit | 
@@ -154,3 +155,8 @@ This project is licensed under the [MIT License](https://github.com/AppleBoiy/pr
 [D3.js]: https://d3js.org
 [SheetJS]: https://sheetjs.com
 [Node.js]: https://nodejs.org/en
+
+[tree.js]: https://github.com/AppleBoiy/prerequisite-tree/blob/main/docs/js/tree.js
+
+[Google Sheets]: https://docs.google.com/spreadsheets
+[Microsoft Excel]: https://www.microsoft.com/en-us/microsoft-365/excel
