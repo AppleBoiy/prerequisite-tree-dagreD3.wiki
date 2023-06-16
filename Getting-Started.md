@@ -1,4 +1,4 @@
-### Prerequisites
+## Prerequisites
 
 Before you can use the Prerequisite Tree tool, ensure that you have the following prerequisites:
 
@@ -34,10 +34,8 @@ Please make sure to have Node.js and Python installed on your system, and ensure
     ```shell
     npm install
     ```
-<a id="usage"/>
 
-### Usage
-
+## Usage
 
 1. Open the `tree.js` file in a text editor.
 2. Provide the URL of the spreadsheet in the [spreadsheetUrl](https://github.com/AppleBoiy/prerequisite-tree/blob/main/docs/js/tree.js#L6) variable inside the `tree.js` file.
