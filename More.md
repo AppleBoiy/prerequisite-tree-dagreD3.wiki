@@ -10,7 +10,3 @@ The Security Policy outlines how we handle and respond to security vulnerabiliti
 
 Review the [Security Policy](https://github.com/AppleBoiy/prerequisite-tree/blob/main/.github/SECURITY.md) for more details.
 
-
-## License
-
-This project is licensed under the [MIT License](https://github.com/AppleBoiy/prerequisite-tree/blob/main/LICENSE).
