@@ -6,15 +6,6 @@ Before you can use the Prerequisite Tree tool, ensure that you have the followin
 - [Python](https://www.python.org) (version 3 or higher)
 - A modern web browser with SVG support
 
-In addition, you will need to have the `http.server` module installed in Python. You can install it by following these steps:
-
-1. Open your command-line interface.
-2. Run the following command to install `http.server`:
-   
-   ```shell
-   pip install http.server
-   ```
-
 Please make sure to have Node.js and Python installed on your system, and ensure that your web browser supports SVG rendering.
 
 
