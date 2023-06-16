@@ -65,6 +65,7 @@ Please make sure to have Node.js and Python installed on your system, and ensure
     npm install
     ```
 <a id="usage"/>
+
 ### Usage
 
 
@@ -91,6 +92,7 @@ Please make sure to have Node.js and Python installed on your system, and ensure
 5. The prerequisite tree will be displayed based on the data from the spreadsheet.
 
 <a id="customization" />
+
 ## Customization
 
 ### Preparing the Spreadsheet
