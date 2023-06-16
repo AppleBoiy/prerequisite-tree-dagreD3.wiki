@@ -5,23 +5,6 @@
 
 > This is the wiki page for the Prerequisite Tree repository. The Prerequisite Tree is a tool that converts a spreadsheet containing course data into a graphical representation of the course prerequisites. It utilizes the [dagreD3] library, [D3.js], and [SheetJS] to generate the tree view.
 
-
-## Table of Contents
-
-- [Overview](#overview)
-- [Getting Started](#getting-started)
-    - [Prerequisites](#prerequisites)
-    - [Installation](#installation)
-    - [Usage](#usage)
-- [Customization](#customization)
-    - [Preparing the Spreadsheet](#preparing-the-spreadsheet)
-- [Contributing](#contributing)
-- [Discussions](#discussions)
-- [Code of Conduct](#code-of-conduct)
-- [Security Policy](#security-policy)
-- [License](#license)
-
-
 ## Overview
 
 The Prerequisite Tree tool allows users to visualize and explore the prerequisite relationships between different courses. It fetches course data from a [Google Sheets], converts it into a JSON format, and generates a tree view using the [dagreD3] library. Users can hover over nodes to view prerequisite details and navigate the tree to understand the course dependencies.
@@ -90,82 +73,6 @@ Please make sure to have Node.js and Python installed on your system, and ensure
 4. Open the web browser and navigate to http://localhost:8000 (or the appropriate address based on your server
    configuration).
 5. The prerequisite tree will be displayed based on the data from the spreadsheet.
-
-<a id="customization" />
-
-## Customization
-
-### Preparing the Spreadsheet
-
-To use the Prerequisite Tree tool, you need to prepare a spreadsheet containing the course data. Follow these steps to
-prepare the spreadsheet:
-
-1. Create a new spreadsheet using a program like [Google Sheets].
-2. Create a table to represent the course data. The table should have the following columns:
-
-   | code    | abbr    | parent | children | conditions          | year | term | full name (ENG)                  | credit |
-   |---------|---------|--------|----------|---------------------|------|------|----------------------------------|--------|
-   | 204101  | CS101   |        | 204201   |                     | 1    | 1    | Introduction to Computer Science | 3      |
-   | 204201  | CS201   | 204101 | 204301   |                     | 1    | 2    | Data Structures and Algorithms   | 4      |
-   | 204301  | CS301   | 204201 |          | Consent of the dept | 2    | 1    | Software Engineering             | 3      |
-   | 204401  | CS401   | 204301 |          | Third year standing | 3    | 2    | Advanced Programming             | 4      |
-   | 206101  | MATH101 |        |          |                     | 1    | 1    | Introduction to Mathematics      | 3      |
-   | 206201  | MATH201 | 206101 |          |                     | 2    | 2    | Calculus                         | 4      |
-
-    - `code`: Represents the course code or identifier.
-    - `abbr`: Represents the abbreviation or short form of the course name.
-    - `parent`: Represents the parent course code or identifier if there is any.
-    - `children`: Represents the child course codes or identifiers if there are any. Use a comma-separated list if there
-      are multiple children.
-    - `conditions`: Represents any specific conditions or prerequisites for the course.
-    - `year`: Represents the academic year in which the course is offered.
-    - `term`: Represents the academic term or semester in which the course is offered.
-    - `full name (ENG)`: Represents the full name of the course in English.
-    - `credit`: Represents the credit value assigned to the course.
-
-3. Fill in the table with the relevant course data, including course codes, names, prerequisites, and descriptions (if
-   applicable). Make sure to use the correct course codes for prerequisites to establish the prerequisite relationships
-   accurately.
-4. Save the spreadsheet and make sure it is accessible online.
-
-Once you have prepared the spreadsheet, you can use it with the Prerequisite Tree tool to generate a graphical
-representation of the course prerequisites.
-
-* You can modify the styles in the [tree.css] file to customize the appearance of the prerequisite tree.
-* Additional configuration options and functionality can be implemented by modifying the [tree.js] file.
-
-
-## Contributing
-
-Contributions are welcome! If you have any suggestions, improvements, or bug fixes, please feel free to contribute. You can:
-
-- Open an issue to discuss potential changes or report a bug.
-- Fork the repository and submit a pull request with your modifications.
-
-Please make sure to follow the [Contributing Guidelines](https://github.com/AppleBoiy/prerequisite-tree/blob/main/.github/CONTRIBUTING.md) when submitting pull requests.
-
-## Discussions
-
-The Discussions section is a place where you can ask questions, share ideas, and engage in conversations with the community. Feel free to start a new discussion or participate in existing ones. We encourage open and respectful communication.
-
-Visit the [Discussions](https://github.com/AppleBoiy/prerequisite-tree/discussions) page to join the conversation.
-
-## Code of Conduct
-
-We expect all contributors and community members to abide by our Code of Conduct. This ensures a welcoming and inclusive environment for everyone involved in the project. We encourage you to read the full version of our Code of Conduct before participating.
-
-Read the [Code of Conduct](https://github.com/AppleBoiy/prerequisite-tree/blob/main/.github/CODE_OF_CONDUCT.md) to learn more.
-
-## Security Policy
-
-The Security Policy outlines how we handle and respond to security vulnerabilities in the Prerequisite Tree project. If you discover a security issue or have concerns about the project's security, please follow the guidelines mentioned in the Security Policy.
-
-Review the [Security Policy](https://github.com/AppleBoiy/prerequisite-tree/blob/main/.github/SECURITY.md) for more details.
-
-
-## License
-
-This project is licensed under the [MIT License](https://github.com/AppleBoiy/prerequisite-tree/blob/main/LICENSE).
 
 [dagreD3]: https://github.com/dagrejs/dagre-d3
 [D3.js]: https://d3js.org
