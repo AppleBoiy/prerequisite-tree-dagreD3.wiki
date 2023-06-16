@@ -1,4 +1,4 @@
-## Prerequisites
+# Prerequisites
 
 Before you can use the Prerequisite Tree tool, ensure that you have the following prerequisites:
 
@@ -18,7 +18,7 @@ In addition, you will need to have the `http.server` module installed in Python.
 Please make sure to have Node.js and Python installed on your system, and ensure that your web browser supports SVG rendering.
 
 
-### Installation
+# Installation
 
 1. Clone the repository:
    ```shell
