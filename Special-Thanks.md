@@ -1,5 +1,3 @@
-## Special Thanks
-
 A heartfelt thank you to all the contributors who have made this project possible through their valuable contributions. Your time, effort, and expertise are greatly appreciated. Thank you for helping to make this project better with each contribution.
 
 We would like to extend our gratitude to the following contributors:
