@@ -1,4 +1,4 @@
-### Preparing the Spreadsheet
+# Preparing the Spreadsheet
 
 To use the Prerequisite Tree tool, you need to prepare a spreadsheet containing the course data. Follow these steps to
 prepare the spreadsheet:
