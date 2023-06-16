@@ -1,0 +1,6 @@
+- [Home](/)
+- [Getting Started](/getting_started)
+- [Customization](/customization)
+- [Acknowledgements](/acknowledgements)
+- [Contributing](/contributing)
+- [License](/license)
