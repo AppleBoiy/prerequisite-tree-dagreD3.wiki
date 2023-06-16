@@ -7,7 +7,7 @@
 
 This update refactors the upgrade script in the wiki page to improve readability, maintainability, and use shorter variable names that relate to their respective jobs. It also updates the instructions in the README.md file to reflect these changes and introduces new features to fade out lines that are not related to the node being hovered over.
 
-[more](update/20230616.md)
+[more](.update/20230616.md)
 
 ---
 
@@ -18,7 +18,7 @@ This update refactors the upgrade script in the wiki page to improve readability
 
 Following recommended community standards in your project offers several benefits, including improved code quality, enhanced maintainability, easier collaboration, wider adoption, and future compatibility. Adhering to these standards promotes clean and readable code, simplifies maintenance and collaboration, attracts contributors and users, and ensures compatibility with evolving industry practices. Ultimately, it increases the chances of your project's success.
 
-[more](update/20230613.md)
+[more](.update/20230613.md)
 
 ---
 
@@ -29,4 +29,4 @@ Following recommended community standards in your project offers several benefit
 
 This update introduces two significant additions to the repository: node highlight functionality and a dedicated wiki section.
 
-[more](update/20230612.md)
+[more](.update/20230612.md)
