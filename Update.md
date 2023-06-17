@@ -9,8 +9,6 @@ This update refactors the upgrade script in the wiki page to improve readability
 
 [more](https://github.com/AppleBoiy/prerequisite-tree/discussions/87)
 
----
-
 
 # 13 June 2023
 ## Improve project to relate Community Standards
@@ -19,8 +17,6 @@ This update refactors the upgrade script in the wiki page to improve readability
 Following recommended community standards in your project offers several benefits, including improved code quality, enhanced maintainability, easier collaboration, wider adoption, and future compatibility. Adhering to these standards promotes clean and readable code, simplifies maintenance and collaboration, attracts contributors and users, and ensures compatibility with evolving industry practices. Ultimately, it increases the chances of your project's success.
 
 [more](https://github.com/AppleBoiy/prerequisite-tree/discussions/86)
-
----
 
 # 12 June 2023
 ## Add Node Highlight and Wiki Section
